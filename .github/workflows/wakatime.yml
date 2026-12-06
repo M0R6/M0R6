@@ -15,7 +15,7 @@ jobs:
     steps:
       - uses: athul/waka-readme@master
         with:
-          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+          WAKATIME_API_KEY: ${{ secrets.WAKATIME_OAUTH_TOKEN }}
           TIME_RANGE: all_time
           LANG_COUNT: 7
           SHOW_TOTAL: true
